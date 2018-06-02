@@ -86,17 +86,12 @@ Down Casting==> Dog d=(Dog)(new Animal())
 
 so in downcasting check below example...we can create refrence variable of more generic type from child class		
 
-Animala a=new Dog();       /// to create a dog instance from animal we have to upcast =>>   Dog d=(Dog) new Animala();
-		
-if(a instanceof Animala) {    //// check instanceof
-			
-Dog d= (Dog)a;  //down casting....to use dog specific thing from animal refrence
-			
-d.speak();
-
+		Animala a=new Dog();  /// to create a dog instance from animal we have to upcast =>>   Dog d=(Dog) new Animala();
+		if(a instanceof Animala) {   //// check instanceof
+			Dog d= (Dog)a; //down casting....to use dog specific thing from animal refrence
+			d.speak();
 		}
-
-
+		
 
 
 
