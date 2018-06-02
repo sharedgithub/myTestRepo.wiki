@@ -92,13 +92,9 @@ so in downcasting check below example...we can create refrence variable of more 
 			d.speak();
 		}
 		
-
-
-
+ 
 		Dog d=new Dog();
-
 		Animala a=(Animala)d;  //upcasting
-
 		a.speak();// this is ok but at runtime overridden method will be called as initially object is of type dog
 
 
