@@ -68,6 +68,10 @@ public void eat(String food){}  // overloading
 
 }
 
+![](http://apprize.info/javascript/oca_2/oca_2.files/image211.jpg)
+
+![](http://apprize.info/javascript/oca_2/oca_2.files/image213.jpg)
+
 
 
 
