@@ -22,7 +22,51 @@ Class can not extend multiple classes due to deadly diamond of death trap
 
 ![](https://1.bp.blogspot.com/-l3ZiXtNH22g/UXKwMchtD1I/AAAAAAAACFY/E_ql9QRIjj8/s1600/Capture.JPG)
 
+private members( methods and variables) are not exposed by the class it can only be called by public members of the class but not from reference variable of the class
 
+### Overriding
+overriding is for defining behaviour specific to the class. Here the implementation of method of superclass is changed but with the following rules
+
+private and static and final methods cannot be override. because we say final just to prevent overriding and static things are class level hence reference variables and child classes cant see them
+
+argument list must match
+
+return type should be same
+
+The access level cannot be more restrictive
+
+And overriding method must not throw new or broaded checked exception than overridden method
+
+if you want to invoke superclass version of overrriden method  then within the overriding method call 
+
+super.methodOfParentClass();
+
+###Overloading
+
+Overloading is just so be nice to the people who will be using our code and making your code available with different argument types so that they dont have to do any conversions prior to calling our code. So the rules are
+
+Arguments MUST change
+
+RetrunType, Access Modifier, Checked exception  CAN change
+
+so which  overloaded version should be called is decided at compile time and which overridded version is to be called is decided at run time
+
+But sometime a method can be both overloaded and overriden
+
+public class Animal{
+
+public void eat(){
+
+}
+}
+
+public class Horse{
+
+public void eat(){}   //overriding
+
+public void eat(String food){}  // overloading
+
+}
 
 
 
