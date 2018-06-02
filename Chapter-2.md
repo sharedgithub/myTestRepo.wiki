@@ -100,6 +100,24 @@ so in downcasting check below example...we can create refrence variable of more 
 
 
 
+### Constructor chaining
+http://apprize.info/javascript/oca_2/oca_2.files/image253.jpg
+
+
+## Constructor rules
+
+Constructor must be of same name as class
+
+must not have return type. if it has then it is a method of same name that of class
+
+complier creates default constructor with no arguments and same access modifiers only when not written explicitly
+
+interfaces does not have constructors. they do not inherit from Object class however Object is supertype for interfaces
+
+Within a method constructor can not be called it can be called via another construcctor
+
+Constructor overloading is possible
+
 
 
 
