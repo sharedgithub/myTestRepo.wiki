@@ -18,4 +18,4 @@ Every class in java is subclass of object class
 
 Class can not extend multiple classes
 
-![Deadly Diamond of Death](https://opensourceforgeeks.blogspot.com/2013/04/interview-question-9-why-multiple.html?m=1)
+![](https://1.bp.blogspot.com/-l3ZiXtNH22g/UXKwMchtD1I/AAAAAAAACFY/E_ql9QRIjj8/s1600/Capture.JPG)
