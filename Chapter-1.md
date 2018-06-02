@@ -23,7 +23,7 @@ int _a; int $b  are legal
 
 # Modifiers-> Access and Non Access Modifiers
 
-*_____Access Modifiers-> Public Protected Private Default. 
+### Access Modifiers-> Public Protected Private Default. 
 
 * Classes can only use public and default. 
 
@@ -35,7 +35,7 @@ int _a; int $b  are legal
 
 *Default access is package level access. Classes can be accessed only by the classes of same package
 
-*______Non Access Modifiers-> final abstract strictfp
+### Non Access Modifiers-> final abstract strictfp
 
 * classes can be final or abstract but not both. final classes cannot be subclassed and abstract class cannot be instantiated
 
@@ -45,7 +45,7 @@ int _a; int $b  are legal
 
 * you make a class final when you dont want it to be subclassed for its methods to be overridden. 
 
-*______Abstract classes
+### Abstract classes
 
 * abstract classes can not be instantiated they are only to be extended for its method to be overridden. abstract classes contains both abstact methods and non abstract methods. But a non abstract class can never have a abstract method. The concept of abstract class is to implement or declare generic methods. 
 
