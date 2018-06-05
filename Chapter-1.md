@@ -120,6 +120,12 @@ public class jadu implements honagaki{
 
 * there is only one copy of static things which all the members shares
 
+* A static method cant access not static (instance) members(varible and methods) as there no instance
+
+* A non static method cant access static method
+
+*
+
 # Array 
 
 * array can contain primitives or objects but array itself is an object
