@@ -119,6 +119,15 @@ Within a method constructor can not be called it can be called via another const
 Constructor overloading is possible
 
 
+### Coupling and Cohesion
+
+Encapsulation: Loose coupling and High Cohesion
+
+Coupling : is the degree by which one class knows about other class apart from exposed apis...like maybe a public or static member. so this should be as low as possible
+
+Cohesion: One class one purpose
+
+
 
 
 
