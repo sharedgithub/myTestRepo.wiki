@@ -118,6 +118,13 @@ Within a method constructor can not be called it can be called via another const
 
 Constructor overloading is possible
 
+So first statement of every constructor is either this() or super()
+
+And when we dont call super() in constructore compliers take care of this
+
+this() invokes another constructor and super() invokes constructor of parent class. pass paramenters inside super and this() to call parammeterized constructores
+
+constructor can use any acccess modifier inlcuding private
 
 ### Coupling and Cohesion
 
