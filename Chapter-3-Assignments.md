@@ -4,7 +4,9 @@ Instance variables and objects live on the heap.
 
 Local variables live on the stack.
 
-Example:????
+Example:
+
+
 
 
 This is legal declaration 
