@@ -6,7 +6,23 @@ Local variables live on the stack.
 
 Example:
 
+Dog d; Reference variable of type d is created on the stack but there is no dog object yet
 
+d=new Dog(); a dog object is created and assigned to d
+
+d.someMethod(d); a copy of reference variable is passed to the method
+
+what are primitive and literal in java
+
+Default values for primitives and Reference type
+
+http://apprize.info/javascript/oca_2/oca_2.files/image382.jpg
+
+Since arrays are object by default they are assigned as null
+
+All the primitive data array if not initialized will hold zero value
+
+static int[] year = new int[100] will contain array of 100 zeros
 
 
 This is legal declaration 
