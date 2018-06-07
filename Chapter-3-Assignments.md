@@ -16,7 +16,7 @@ what are primitive and literal in java
 
 Default values for primitives and Reference type
 
-http://apprize.info/javascript/oca_2/oca_2.files/image382.jpg
+![](http://apprize.info/javascript/oca_2/oca_2.files/image382.jpg)
 
 Since arrays are object by default they are assigned as null
 
@@ -48,9 +48,40 @@ Local variables are next; they live as long as their method remains on the stack
 
 Block variables live only as long as the code block is executing. for(int i=2;i<20,i++) here i is block variable
 
-### Garbage collector
+## Garbage collector
 
-making sure that the heap has as much free space as possible
+it makes sure that the heap has as much free space as possible
 
 The garbage collector is under the control of the JVM; JVM decides when to run the garbage collector.
+
+an object is eligible for garbage collection when no live thread can access it
+
+### There are some ways by which we can make object elligible for garbage collection
+
+StringBuffer sb=new StringBuffer("hello");
+sb=null;   // nulling a reference
+sb=new StringBuffer("world");   // reassinment
+
+so the reference variable sb when set to null the stringbuffer object with value hello is elligible for Garbage collection
+
+reassignment also makes the previous hello strigbuffer object elligible for GC
+
+so to request jvm's garbage collector we can use System.gc(). But it is only a request, whether or not jvm will perform garbage collection is not guaranteed.
+
+Object class has finalize() method which is for the object to do cleanup before getting removed by GC. but then again it will run or not is not guranteed.
+
+
+### Pass by value
+
+Java passes variables by value. ie it passes the bits representing the value of the variable. so the primitive type it refers to a value but when we pass refrence variable, the bits representing the object is passed . and inside the method another copy reference variable is created which refers to the same object.
+
+but in any case whether you pass a primitive data, array, or a reference variable...you cannot change the value/refernece of the passed object. Passed reference variable state can change but the object it is reffering to cannot change.
+
+## local variable and local object references or reference variable
+
+so all the local variable defined should be initialized with a value explicitly. 
+
+## Arrays
+
+Arays are objects which can store multiple variables of same type. It can hold either primitive or object refrences
 
