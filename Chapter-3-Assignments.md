@@ -130,8 +130,51 @@ int x=i.intValue();  //unwrap it
 int x=Integer.parseInt(i);
 
 
+### some conditional stuff
+
+so java loops we have do while and while and for loops
+
+break statement breaks the entire loop while the continue statement breaks only the current iteration. and these two staments cannot be used outside loop because compiler will throw error. however break can be used with switch
+
+switch(var){
+
+  case 1:
+
+   break;
+
+case 2:
+
+  break;
+
+default:
+
+}
 
 
+## Exceptions
+
+try{
+
+//execute some code
+
+}catch(Exception e){
+
+//handle execption
+
+}finally{
+
+//wite some code which will execute after try whether or not exception occurs
+
+}
+
+so along with try a catch or a finally block is a must
+
+Every exception is subclass of java.lang.Exception
+
+![](http://apprize.info/javascript/oca_2/oca_2.files/image727.jpg)
+
+Exceptions alters program flow
+error represent unusual situation which is not caused by the program  like running out of memory
 
 
 
