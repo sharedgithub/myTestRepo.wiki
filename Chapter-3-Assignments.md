@@ -14,7 +14,7 @@ d.someMethod(d); a copy of reference variable is passed to the method
 
 what are primitive and literal in java
 
-Default values for primitives and Reference type
+Default values for primitives and Reference type...here we are talking about instance variables
 
 ![](http://apprize.info/javascript/oca_2/oca_2.files/image382.jpg)
 
@@ -84,4 +84,54 @@ so all the local variable defined should be initialized with a value explicitly.
 ## Arrays
 
 Arays are objects which can store multiple variables of same type. It can hold either primitive or object refrences
+
+
+### initialization block
+
+so initialization block of a class are of two type static and normal initialization block...it is used to execute code when class is loaded first with new keyword. static init block executes first and normal init block executes after static block
+
+class Animal{
+
+static{ int x=3;}
+
+{System.out.println("this is normal init")}
+
+}
+
+
+### ternary operator
+
+(a>b)?b=20:b=0;
+
+String important method: charAt(),trim(),length(),equalsIgnoreCase(),substring(),toLowerCase(), concat()
+
+## wrapper class autoboxing boxing widening and var-args
+
+Wrapper classes is to wrap primitive values in an object so that they can be treated as an object. Also to provide utility methods like mentioned below to primitives
+
+
+1) xxxValue()
+2) parseXxx();
+3) valueOf();
+
+There is a wrapper class for every primitive
+
+boolean=>Boolean  byte=>Byte  char=>Character int=>Integer  long=>Long
+
+
+Integer i=new Integer("42");//wrap it
+
+Integer i=Integer.valueof("42");
+
+Integer i=new Integer(42); 
+
+int x=i.intValue();  //unwrap it
+
+int x=Integer.parseInt(i);
+
+
+
+
+
+
 
