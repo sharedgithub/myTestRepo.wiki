@@ -22,4 +22,10 @@ arrays are basically object with fixed number of items and of same type
 
 so for array O(1) time complexity for data access and O(N) for search
 
+### Mehonds
+
+void methods can have return statement in the function as 
+
+return;
+
 

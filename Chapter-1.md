@@ -1,4 +1,3 @@
-1# c# hapter
 
 * class is a template that describes what kind of state and behaviour its objects can be
 
