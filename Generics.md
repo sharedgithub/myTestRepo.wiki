@@ -1,6 +1,10 @@
 ![](http://apprize.info/javascript/oca_2/oca_2.files/image1290.jpg)
 
 
+type erasure means that generic type information is not available to the JVM at runtime, only compile time.
+
+we can not have primitive type
+
 
 package Generics;
 
@@ -12,7 +16,7 @@ import Zoo.Dog;
 
 public class TestGener {
 
-	//Generics are for type safety of your program
+	//Generics are for compile time type safety of your program
 
 	// the below declaration is type safe and consider string object only
 	List<String> st=new ArrayList<>();

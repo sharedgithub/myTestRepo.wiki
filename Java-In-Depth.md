@@ -280,3 +280,27 @@ catch(IOException | SQLException | Exception ex){
 }
 
 https://www.journaldev.com/2167/java-exception-interview-questions-and-answers
+
+
+
+
+##Nested Classes
+
+nested classes is for coupling classes using only each other together for better design
+
+Types:
+	Inner Classes 
+		Annonymous Classes
+		Local Classes
+		Non Static Member clasess
+		
+	Static member clasess // these classes can never access instance member of the class
+		
+Access Level : Private Public Protected Default  // note that the main outer class access level can only be public or default
+
+Outer.class  Outer$Nested.class   // compiler produces these two classes
+
+
+
+
+
